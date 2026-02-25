@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* 1. Animated Moving Background */
 body {
     margin: 0;
@@ -126,3 +127,35 @@ button:nth-child(4):hover, #row:last-child button:last-child:hover {
     #cc { padding: 20px; }
     button { height: 55px; }
 }
+=======
+button
+{
+    height: 50px;
+    width: 50px;
+    font-size: 20px;
+    margin: 4px;
+    border-radius: 10px;
+    background-color: peru;
+    
+}
+button:hover
+{
+    background-color: whitesmoke;
+    color: rgb(2, 204, 2);
+}
+#row
+{
+    display: flex;
+ 
+}
+#aa
+{
+    display: flex;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    width: 220px;
+    height: 40px;
+    border: 3px solid black;
+}
+>>>>>>> b82fe2fc958ee57cd395de5135ca63ce53889759
